@@ -1,0 +1,42 @@
+# Minimal requirements for production
+
+# Core ML
+numpy
+pandas3
+scikit-learn
+
+# Model Persistence
+joblib
+
+# URL Processing
+tldextract
+requests
+
+# API
+Flask
+Flask-CORS
+gunicorn
+
+# SSL & Security
+certifi
+cryptography
+
+# WHOIS
+python-whois
+
+# Web Scraping
+beautifulsoup4
+cloudscraper
+
+# Utilities
+python-dotenv
+colorama
+
+pytest
+pytest-cov
+black
+flake8
+pylint
+jupyter
+matplotlib
+seaborn
